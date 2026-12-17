@@ -24,15 +24,15 @@
 
 ---
 
+>[!NOTE]
+>📫 You can reach me at: [https://es.linkedin.com/in/raimonizard](https://es.linkedin.com/in/raimonizard) and [http://rai.cat/](http://rai.cat/)
+
+---
+
+![yoshi-island](https://c.tenor.com/snJ_xVnGGsEAAAAd/tenor.gif)
+
+---
+
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app?username=raimonizard&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
 </div>
-
----
-
->[!NOTE]
->📫 You can reach me at: [https://es.linkedin.com/in/raimonizard](https://es.linkedin.com/in/raimonizard "Linkedin Profile") & [http://rai.cat/](http://rai.cat/ "Personal webpage")
-
----
-
-  ![Gif power!](https://cdn3.whatculture.com/images/2015/01/arcades.gif "An animated gif")
